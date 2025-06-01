@@ -1,6 +1,7 @@
 # Instalación de MongoDB 8.0 Community Edition en Ubuntu
 
 ## Paso 1:
+
 Instalar dependencias necesarias (gnupg y curl)si no están ya instalados:
 
 ![image](https://github.com/user-attachments/assets/92a78477-dcc7-4060-8895-37ae95f66ac0)
