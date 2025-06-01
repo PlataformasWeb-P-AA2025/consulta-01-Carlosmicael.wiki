@@ -42,15 +42,11 @@ Ver la base actual
 
 <img width="842" alt="image" src="https://github.com/user-attachments/assets/613b1726-f6f4-4929-a590-c4d043e464ab" />
 
-
 <img width="847" alt="image" src="https://github.com/user-attachments/assets/ff819ba3-52f8-4d5a-8696-7a7546708818" />
-
 
 <img width="209" alt="image" src="https://github.com/user-attachments/assets/79324668-4d1f-4168-9b02-3a4e1032af8f" />
 
-
 <img width="656" alt="image" src="https://github.com/user-attachments/assets/1a538579-e9f3-4295-995f-9142bcc34fb3" />
-
 
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/9b047611-b178-45f9-a0ae-b10be408e21e" />
 
